@@ -7,4 +7,4 @@ The repository includes the phase 2 crawler, the collected and transformed datas
 ## Project team
 
 - Ali Johari Tehrani
-- Mohammad Amin Agahi Fard
+- Mohammad Amin AgahiFard
