@@ -1,0 +1,34 @@
+{
+  "notes": [],
+  "categories_with_multiple_source_parents": 20,
+  "categories_from_course_only": 10,
+  "categories": 788,
+  "category_parent_relationships": 790,
+  "course_files": 150,
+  "dup_courses": 0,
+  "no_title": 0,
+  "no_category": 0,
+  "unknown_level": 0,
+  "null_price": 0,
+  "null_description": 0,
+  "null_rating": 0,
+  "lessons_type_other": 0,
+  "rejected_reviews": {
+    "dup": 0,
+    "bad_rating": 0,
+    "no_course": 0
+  },
+  "rows": {
+    "category.csv": 788,
+    "category_parent.csv": 790,
+    "chapter.csv": 1397,
+    "course.csv": 150,
+    "course_instructor.csv": 166,
+    "instructor.csv": 90,
+    "lesson.csv": 11003,
+    "organization.csv": 5,
+    "prerequisite.csv": 0,
+    "stage_review.csv": 897,
+    "users_instructor.csv": 90
+  }
+}

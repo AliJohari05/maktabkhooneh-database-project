@@ -1,0 +1,789 @@
+category_id,name,slug,parent_id
+1,هوش مصنوعی,artificial-intelligence,
+2,مفاهیم هوش مصنوعی,artificial-intelligence-concepts,1
+3,شبکه‌های عصبی,neural-networks,2
+4,ماشین لرنینگ,machine-learning,2
+5,علم داده,data-science,2
+6,یادگیری عمیق,deep-learning,2
+7,مبانی هوش مصنوعی,fondamental-artificial-intelligence,2
+8,پردازش تصویر,image-processing,2
+9,مهندسی پرامپت,prompt-engineering,2
+10,بینایی ماشین,machine-vision,2
+11,بیوانفورماتیک,bioinformatics,2
+12,پردازش سیگنال,signal-processing,2
+13,NLP,nlp,2
+14,کاربردهای هوش مصنوعی,ai-applications,1
+15,طراحی گرافیک با هوش مصنوعی,ai-graphic-design,14
+16,استفاده از هوش مصنوعی در اکسل,ai-in-excel,14
+17,پژوهش و مقاله نویسی با هوش مصنوعی,ai-research-writing,14
+18,طراحی سایت با هوش مصنوعی,ai-website-builder,14
+19,کسب درآمد از هوش مصنوعی,make-money-with-ai,14
+20,کاربردهای هوش مصنوعی برای مارکتینگ,ai-in-marketing,14
+21,کاربردهای هوش مصنوعی برای مدیران,ai-for-managers,14
+22,هوش مصنوعی برای برنامه‌نویسی,artificial-intelligence-programming,1
+23,Codex AI,codex-ai,22
+24,Cursor AI,cursor-ai,22
+25,وایب کدینگ,vibe-coding,22
+26,Claude Code,claude-code,22
+27,ساخت چت بات با هوش مصنوعی,ai-chatbot-development,22
+28,RAG و LangChain,rag-langchain,22
+29,ChatGPT,chat-gpt,22
+30,GenAI,genai,22
+31,DeepSeek,deepseek,22
+32,LLM,llm,22
+33,R,r-programming-language,22
+34,متلب,matlab,22
+35,ابزارهای هوش مصنوعی,artificial-intelligence-tools,1
+36,ComfyUI و Stable Diffusion,comfyui-stable-diffusion,35
+37,NotebookLM,notebooklm,35
+38,Claude AI,claude-ai,35
+39,n8n,n8n,35
+40,Grok,grok,35
+41,هوش مصنوعی برای تولید محتوا,artificial-intelligence-content-production,1
+42,Dall⋅E,dalle,41
+43,Midjourney,midjourney,41
+44,هوش مصنوعی برای تولید ویدیو,artificial-intelligence-video-production,41
+45,برنامه‌نویسی,programming,
+46,زبان‌های برنامه‌نویسی,programming-languages,45
+47,پایتون,python,46
+48,اصول برنامه‌نویسی,principles-programming,46
+49,جاوا,java,46
+50,جاوا اسکریپت,java-script,46
+51,php,php,46
+52,C/C++,c-plus-plus,46
+53,React,react,46
+54,#C,c,46
+55,گولنگ,golang,46
+56,Kotlin,kotlin,46
+57,Ruby,ruby,46
+58,Scala,scala,46
+59,برنامه نویسی بدون کد,no-code-programming,46
+60,هوش مصنوعی و علم داده,ai-data-science,45
+61,Pandas,pandas,60
+62,طراحی سایت,web-design,45
+63,Next.js,nextjs,62
+64,HTML و CSS,html-css,62
+65,برنامه‌نویسی فرانت اند,front-end-programming,62
+66,طراحی سایت فروشگاهی,ecommerce-web-design,62
+67,ASP.NET Core,asp-net-core,62
+68,جنگو,django,62
+69,فول‌ استک,full-stack-development,62
+70,ووکامرس,woocommerce,62
+71,REST API,rest-api,62
+72,المنتور,elementor,62
+73,Node.js,nodejs,62
+74,برنامه‌نویسی بک اند,backend-programming,62
+75,وردپرس,wordpress,62
+76,پلاگین نویسی,plugin-writing,62
+77,ویژوال کامپوزر,visual-composer,62
+78,لاراول,laravel,62
+79,طراحی اپلیکیشن,application-design,45
+80,برنامه‌نویسی اندروید,android-programming,79
+81,ساخت ربات تلگرام,telegram-bot-development,79
+82,برنامه‌نویسی iOS,ios-programming,79
+83,برنامه‌نویسی فلاتر,flutter-programming,79
+84,پایگاه داده,database,45
+85,بیگ دیتا,big-data,84
+86,Mongo DB,mongo-db,84
+87,BI,bi,84
+88,MySQL,mysql,84
+89,POSTGRESQL,postgresql,84
+90,Oracle SQL,oracle-sql,84
+91,آپاچی,apache,84
+92,مفاهیم پایگاه داده,database-concepts,84
+93,SQL Server,sql-server,84
+94,NoSQL,nosql,84
+95,بازی‌سازی,game-development,45
+96,UNITY,unity,95
+97,UNREAL ENGINE,unreal-engine,95
+98,طراحی بازی موبایل,mobile-game-design,95
+99,ابزارهای برنامه‌نویسی,programming-tools,45
+100,جیرا,jira,99
+101,ویژوال استودیو,visual-studio,99
+102,کنترل پروژه IT,it-project-control,99
+103,تست نرم افزار,software-testing,99
+104,گیت,git,99
+105,برنامه‌نویسی کودکان و نوجوانان,programming-training-children-teenagers,45
+106,اسکرچ Scratch برای کودک و نوجوان,scratch,105
+107,آی‌تی و نرم‌افزار,it-software,
+108,نرم‌افزارهای کاربردی,software-applications,107
+109,اکسل برای کارهای اداری,excel-office-work,108
+110,ICDL,icdl,108
+111,پاورپوینت,powerpoint,108
+112,اکسل,excel,108
+113,کار با کامپیوتر,computer-basics,108
+114,ورد,word,108
+115,ورد برای کارهای اداری,word-office-work,108
+116,اکسس,access,108
+117,گوگل شیت,google-sheets,108
+118,اوت لوک,outlook,108
+119,آفیس,office,108
+120,مبانی امنیت,security,107
+121,OSINT و مهندسی اجتماعی,osint-social-engineering,120
+122,رمزنگاری,cryptography,120
+123,اصول امنیت,basics-security,120
+124,SOC و امنیت دفاعی,soc,120
+125,شبکه,computer-networks,107
+126,نتورک پلاس,network-plus,125
+127,ویندوز سرور، MCSA و MCSE,windows-server-mcsa,125
+128,سیسکو,cisco,125
+129,CCNA,ccna,125
+130,میکروتیک,microtic,125
+131,مفاهیم شبکه,network-concepts,125
+132,مایکروسافت,microsoft,125
+133,VoIP,voip,125
+134,امنیت شبکه,network-security,107
+135,تست نفوذ,penetration-test,134
+136,کالی لینوکس,kali-linux,134
+137,Security+,security-plus,134
+138,امنیت اطلاعات,information-security,134
+139,هک,hack,134
+140,DevOps,devops,107
+141,AWS,aws,140
+142,Azure,azure,140
+143,Docker,docker,140
+144,Ansible و Terraform,ansible-terraform,140
+145,CI/CD و DevSecOps,ci-cd-devsecops,140
+146,Cloud,cloud,140
+147,Kubernetes,kubernetes,140
+148,بلاک چین,blockchain,107
+149,برنامه‌نویسی بلاک چین,blockchain-programming,148
+150,سیستم عامل,operating-system,107
+151,CMD و PowerShell,cmd-powershell,150
+152,VMware,vmware,150
+153,لینوکس,linux,150
+154,LPIC و RHCSA,lpic-rhcsa,150
+155,ویندوز,windows,150
+156,مجازی‌سازی,virtualization,150
+157,سخت‌افزار,hardware,107
+158,زبان اسمبلی,assembly-language,157
+159,طراحی مدار,circuit-design,157
+160,Embedded system,embedded-system,157
+161,آلتیوم دیزاینر,altium-designer,157
+162,ساخت ربات,build-robot,157
+163,اینترنت اشیاء,internet-things,157
+164,FPGA,fpga,157
+165,میکرو کنترلر,micro-controller,157
+166,آردوینو,arduino,157
+167,زبان‌های خارجی,language,
+168,زبان انگلیسی,english-language,167
+169,مکالمه انگلیسی,english-conversation,168
+170,گرامر انگلیسی,english-grammer,168
+171,لغات ضروری,essential-words,168
+172,تلفظ زبان انگلیسی,english-pronunciation,168
+173,اصطلاحات انگلیسی,english-idioms,168
+174,تقویت ریدینگ,reading-enhancement,168
+175,تقویت لیسنینگ,listening-enhancement,168
+176,تقویت رایتینگ,improve-writing,168
+177,تقویت اسپیکینگ,reinforcement-speaking,168
+178,انگلیسی در سفر,english-travel,168
+179,زبان ترکی استانبولی,turkish,167
+180,زبان آلمانی,germany,167
+181,زبان فرانسه,french,167
+182,زبان اسپانیایی,spanish,167
+183,زبان عربی,arabic,167
+184,زبان چینی,chinese,167
+185,زبان ایتالیایی,italian,167
+186,زبان روسی,russian,167
+187,زبان کره‌ای,korean,167
+188,زبان هندی,indian,167
+189,زبان هلندی,dutch,167
+190,زبان سوئدی,swedish,167
+191,آزمون‌ها,language-exam,167
+192,رایتینگ تافل,toefl-writing,191
+193,آیلتس,ielts,191
+194,اسپیکینگ آیلتس,speaking-ielts,191
+195,رایتینگ آیلتس,writing-ielts,191
+196,ریدینگ آیلتس,reading-ielts,191
+197,لیسنینگ آیلتس,ielts-listening,191
+198,تافل,toefl-test,191
+199,دولینگو,duolingo,191
+200,PTE,pte,191
+201,GRE,gre,191
+202,CAE,cae,191
+203,FCE,fce,191
+204,TOEIC,toeic,191
+205,TESOL,tesol,191
+206,TEFL,tefl,191
+207,Goethe,goethe,191
+208,خدمات تصحیح,proofreading-services,167
+209,خدمات تصحیح تافل,toefl-correction,208
+210,خدمات تصحیح آیلتس,ielts-correction,208
+211,مدیریت و کسب و کار,management-business,
+212,دیجیتال مارکتینگ,digital-marketing,211
+213,لینکدین,linkedin,212
+214,کلمات کلیدی,keyword,212
+215,کمپین تبلیغاتی,advertising-campaign,212
+216,ویدئو مارکتینگ,video-marketing,212
+217,اینستاگرام,instagram,212
+218,لینک‌سازی,link-building,212
+219,گوگل آنالیتیکس,google-analytics,212
+220,تبلیغات آنلاین,online-advertising,212
+221,سئو کلاه سفید,white-hat-seo,212
+222,اصول دیجیتال مارکتینگ,principles-digital-marketing,212
+223,ابزارهای دیجیتال مارکتینگ,digital-marketing-tools,212
+224,ایمیل مارکتینگ,email-marketing,212
+225,تولید محتوا,content-production,212
+226,کپی‌ رایتینگ,copywriting,212
+227,گوگل ادز,google-ads,212
+228,شبکه های اجتماعی,social-networks,212
+229,تبلیغات کلیکی,click-advertising,212
+230,بازاریابی محتوا,content-marketing,212
+231,سئو,seo,212
+232,مدیریت,management,211
+233,OKR و KPI,okr-kpi,232
+234,جذب و استخدام,recruitment,232
+235,اصول مدیریت,principles-management,232
+236,قانون کار,labor-law,232
+237,مدیریت ریسک,risk-management,232
+238,مدیریت منابع,resource-management,232
+239,حقوق و دستمزد و جبران خدمات,compensation-and-benefits,232
+240,انبارداری,warehouse,232
+241,مدیریت زنجیره تامین,supply-chain-management,232
+242,مدیریت استراتژی,strategy-management,232
+243,تفکر طراحی,design-thinking,232
+244,SAP,sap,232
+245,مدیریت مالی,financial-management,232
+246,کنترل کیفیت,quality-control,232
+247,فرهنگ سازمانی,organizational-culture,232
+248,مدیریت سیستم‌های اطلاعاتی و فناوری اطلاعات,management-information-systems-technology,232
+249,لین و شش سیگما,lean-six-sigma,232
+250,مدیریت تولید,production-management,232
+251,مدیریت استعداد و جانشین‌پروری,talent-management,232
+252,تجارت بین‌الملل,international-trading,232
+253,مدیریت منابع انسانی,human-resources-management,232
+254,مدیریت عملیات,operation-management,232
+255,ارزیابی عملکرد,performance-evaluation,232
+256,مدیریت فرآیند,business-process-management,232
+257,بازاریابی,marketing,211
+258,استراتژی بازاریابی,marketing-strategy,257
+259,برندینگ,branding,257
+260,مفاهیم بازاریابی,marketing-concepts,257
+261,تحقیقات بازار,market-research,257
+262,توسعه بازار,market-development,257
+263,هک رشد و بازاریابی رشد,growth-marketing,257
+264,مدیریت پروژه,business-project-management,211
+265,اصول مدیریت پروژه,principles-project-management,264
+266,مدیریت پروژه چابک,agile-project-management,264
+267,کنترل پروژه,project-control,264
+268,آزمون‌های مدیریت پروژه,project-management-tests,264
+269,MSP,msp,264
+270,نرم‌افزارهای مدیریت پروژه,project-management-software,264
+271,مدیریت مالی پروژه,project-financial-management,264
+272,مدیریت قراردادهای پروژه,management-project-contract,264
+273,فروش,sales,211
+274,قیمت‌گذاری,pricing,273
+275,مدیریت فروش,sales-management,273
+276,مهارت‌های فروش,sales-skills,273
+277,فروش تلفنی و حضوری,phone-and-field-sales,273
+278,مدیریت ارتباط مشتری,customer-relationship-management,273
+279,اصول فروش,principles-selling,273
+280,مدیریت محصول,product-management,211
+281,مهارت‌های مدیر محصول,product-manager-skill,280
+282,طراحی UX,ux-design,280
+283,اصول مدیریت محصول,principles-product-management,280
+284,طراحی UI,ui-design,280
+285,فیگما,figma,280
+286,تحلیل کسب و کار,business-analysis,211
+287,داده‌ کاوی,data-mining,286
+288,تحلیل داده,data-analysis,286
+289,مصورسازی داده,data-visualization,286
+290,SPSS,spss,286
+291,تحلیل آماری,statistical-analysis,286
+292,هوش تجاری,business-intelligence,286
+293,Power BI,power-bi,286
+294,Tableau,tableau,286
+295,کارآفرینی,entrepreneurship,211
+296,کسب درآمد با گوشی,make-money-with-phone,295
+297,استارت آپ,startup,295
+298,اصول کارآفرینی,principles-entrepreneurship,295
+299,برنامه‌ریزی و مدل‌سازی کسب و کار,business-planning-modeling,295
+300,یوتیوب و کسب درآمد از آن,youtube-monetization,295
+301,مالی و سرمایه‌گذاری,finance-investment,
+302,بورس,exchange,301
+303,تابلوخوانی بورس,tape-reading,302
+304,نوسان‌گیری و اسکلپ,scalping-swing,302
+305,مفاهیم بورس,concepts-stock-market,302
+306,کندل‌شناسی,candlestick,302
+307,ایچیموکو,ichimoku,302
+308,اختیار معامله,options-trading,302
+309,تحلیل تکنیکال بورس,technical-analysis-stock-market,302
+310,تحلیل بنیادی بورس,fundamental-analysis-stock-market,302
+311,مهارت‌های بورسی,stock-market-skill,302
+312,استراتژی معاملاتی,trading-strategy,302
+313,فیلترنویسی,filter-writing,302
+314,پرایس اکشن,price-action,302
+315,معاملات الگوریتمی,algorithmic-trading,302
+316,مالی و حسابداری,financial-accounting,301
+317,حسابداری,accounting,316
+318,تحلیل صورت‌های مالی,financial-statement-analysis,316
+319,سپیدار,sepidar,316
+320,حسابداری صنعتی,industrial-accounting,316
+321,نسبت‌های مالی,financial-ratio,316
+322,حسابرسی,audit,316
+323,تحلیل و مدل‌سازی مالی,financial-analysis-modeling,316
+324,اصول حسابداری,accounting-principles,316
+325,مالیات,tax,316
+326,سرمایه‌گذاری,investment,301
+327,فارکس,forex,326
+328,روانشناسی معامله‌گری و ترید,trading-psychology,326
+329,ارزهای دیجیتال,digital-currency,326
+330,طلا,gold-investment,326
+331,NFT,nft,326
+332,متاورس,metaverse,326
+333,هوش مالی,financial-intelligence,326
+334,ترید,trade,326
+335,فیوچرز,futures,326
+336,بیت کوین,bitcoin,326
+337,استراتژی فارکس,forex-strategy,326
+338,اندیکاتور,indicator,326
+339,مهارت‌های زندگی,life-skills,
+340,توسعه فردی,personal-development,339
+341,رفتار سازمانی,organizational-behavior,340
+342,کار تیمی,teamwork,340
+343,مهارت گوش دادن و همدلی,active-listening,340
+344,مدیریت زمان,time-management,340
+345,تفکر خلاق,creative-thinking,340
+346,افزایش بهره‌وری و عملکرد,increase-productivity-performance,340
+347,سخنرانی,public-speaking,340
+348,مدیریت تعارض,conflict-management,340
+349,مذاکره,negotiation,340
+350,جرات‌مندی و نه گفتن,assertiveness,340
+351,هوش هیجانی,emotional-intelligence,340
+352,هدف‌ گذاری,goal-setting,340
+353,غلبه بر اهمال‌کاری,procrastination,340
+354,افزایش تمرکز,focus,340
+355,خودباوری,self-esteem,340
+356,حل مسئله,problem-solving,340
+357,شخصیت‌شناسی,character-recognition,340
+358,ذهنیت رشد,growth-mindset,340
+359,رهبری,leadership,340
+360,تند خوانی,fast-reading,340
+361,فن بیان,rhetorical,340
+362,تیپ شخصیتی,character-type,340
+363,تفکر انتقادی,critical-thinking,340
+364,اعتماد به نفس,self-confidence,340
+365,تفکر سیستمی,systematic-thinking,340
+366,ارتباط موثر,effective-communication,340
+367,تاب‌آوری,resilience,340
+368,تصمیم‌گیری,decision-making,340
+369,زبان بدن,body-language,340
+370,عادت‌سازی,habit-building,340
+371,هوش کلامی,verbal-intelligence,340
+372,مهارت مطالعه,study-skills,340
+373,خودشناسی,self-awareness,340
+374,کوچینگ,coaching,340
+375,تقویت حافظه,memory-improvement,340
+376,سلامت روان,mental-health,339
+377,درمان تروما,trauma-healing,376
+378,درمان کمال‌گرایی,perfectionism,376
+379,ADHD و نقص توجه,adhd,376
+380,ازدواج موفق,successful-marriage,376
+381,درمان وسواس فکری,ocd-treatment,376
+382,روانشناسی کودک,child-psychology,376
+383,اختلال شخصیت,personality-disorder,376
+384,روابط عاطفی,romantic-relationships,376
+385,اضطراب اجتماعی,social-anxiety,376
+386,کنترل خشم,anger-control,376
+387,کاهش استرس,reducing-stress,376
+388,شادزیستی و روانشناسی مثبت,happiness,376
+389,مشاوره خانواده,family-counselling,376
+390,موفقیت شغلی,career-success,376
+391,درمان افسردگی,depression-treatment,376
+392,سلامت جسمی,physical-health,339
+393,تغذیه و رژیم,nutrition-diet,392
+394,کمک‌های اولیه,first-aid,392
+395,طب سنتی,traditional-medicine,392
+396,خود درمانی,self-curing,392
+397,خواب بهتر,sleep,392
+398,مهاجرت و اپلای,migration-application,339
+399,مهاجرت تحصیلی,educational-immigration,398
+400,مصاحبه استخدامی,job-interview,398
+401,مهاجرت کاری,work-migration,398
+402,رزومه‌نویسی,resume-writing,398
+403,مهارت‌های فنی و شغلی,technical-job-skills,339
+404,برق خودرو,car-electricity,403
+405,تعمیرات موبایل,mobile-repair-training,403
+406,تعمیرات برد الکترونیکی,electronic-board-repair-training,403
+407,PLC,plc-training,403
+408,برق ساختمان,building-electrical-training,403
+409,نامه‌نگاری اداری,official-letter-writing,403
+410,پرورش گل و گیاه,gardening,403
+411,نصب دوربین مدار بسته,security-camera-installation-lesson,403
+412,مسیر شغلی,career-development,403
+413,تهویه مطبوع,air-conditioning,403
+414,تعمیرات لوازم خانگی,home-appliance-repair-training,403
+415,برق صنعتی,industrial-electricity,403
+416,جوشکاری,welding,403
+417,آشپزی,cooking,403
+418,آزمون‌های استخدامی,employment-test,403
+419,ورزش,sport,339
+420,یوگا,yoga,419
+421,شطرنج,chess,419
+422,تناسب اندام,fitness,419
+423,دفاع شخصی و رزمی,personal-defense-combat,419
+424,مدیتیشن,meditation,419
+425,بدنسازی,bodybuilding,419
+426,دانشگاهی: فنی و مهندسی,academic-technical-engineering,
+427,مهندسی برق,electrical-engineering,426
+428,پروتئوس,proteus,427
+429,نرم‌افزارهای مهندسی برق,electrical-engineering-software,427
+430,ماشین‌های الکتریکی,electrical-machines,427
+431,دروس عمومی مهندسی برق,general-courses-electrical-engineering,427
+432,قدرت,power-engineering,427
+433,کنترل,control,427
+434,مخابرات,telecommunications,427
+435,الکترونیک,electronic,427
+436,دیجیتال,digital,427
+437,کنترل خطی,linear-control,427
+438,مدارهای الکتریکی,electrical-circuits,427
+439,مهندسی کامپیوتر,computer-engineering,426
+440,دروس عمومی مهندسی کامپیوتر,general-courses-computer-engineering,439
+441,رشته مهندسی نرم‌افزار,software-engineering,439
+442,رشته هوش مصنوعی,artificial-intelligence-field,439
+443,رشته معماری کامپیوتر,computer-architecture,439
+444,طراحی الگوریتم,algorithm-design,439
+445,برنامه‌سازی,program-making,439
+446,رشته امنیت و شبکه,security-network-field,439
+447,مهندسی مکانیک,mechanical-engineering,426
+448,نقشه‌کشی و نقشه‌خوانی صنعتی,technical-drawing,447
+449,دینامیک,dynamics,447
+450,نرم‌افزارهای مهندسی مکانیک,mechanical-engineering-software,447
+451,آباکوس,abaqus,447
+452,دروس عمومی مهندسی مکانیک,general-mechanical-engineering-courses,447
+453,سیالات,fluids,447
+454,ساخت و تولید,manufacturing,447
+455,جامدات,solids,447
+456,مکاترونیک,mechatronics,447
+457,مهندسی دریا,marine-engineering,447
+458,تبدیل انرژی,energy-conversion,447
+459,مقاومت مصالح,strength-materials,447
+460,کتیا,katya,447
+461,طراحی اجزا,component-design,447
+462,مکانیک خودرو,auto-mechanic,447
+463,سالیدورک,solidworks,447
+464,مهندسی صنایع,industrial-engineering,426
+465,دروس عمومی مهندسی صنایع,general-industrial-engineering-courses,464
+466,نرم‌افزارهای مهندسی صنایع,industrial-engineering-software,464
+467,تحقیق در عملیات,operations-research,464
+468,مدیریت پروژه,industrial-project-management,464
+469,لجستیک و زنجیره تامین,logistics-supply-chain,464
+470,تحلیل داده,industrial-data-analysis,464
+471,مدیریت کیفیت,quality-management,464
+472,مهندسی عمران,civil-engineering,426
+473,ArcGIS و GIS,gis,472
+474,دروس عمومی مهندسی عمران,general-civil-engineering-courses,472
+475,BIM,bim,472
+476,نرم‌افزارهای مهندسی عمران,civil-engineering-software,472
+477,سازه و زلزله,structure-earthquake,472
+478,مدیریت ساخت,construction-management,472
+479,آب و محیط زیست,water-environment,472
+480,ژئوتکنیک,geotechnic,472
+481,راه و ترابری,road-transportation,472
+482,مدیریت حمل و نقل,transport-management,472
+483,زمین‌شناسی,geology,472
+484,نقشه برداری,mapping,472
+485,طراحی سازه,structure-design,472
+486,تحلیل سازه,structural-analysis,472
+487,زلزله‌نگاری,seismography,472
+488,ایتبس,etabs,472
+489,مهندسی معماری,architectural-engineering,426
+490,مباحث دانشگاهی مهندسی معماری,architecture-academic-topic,489
+491,دروس عمومی مهندسی معماری,general-architectural-engineering-courses,489
+492,نرم‌افزارهای مهندسی معماری,architectural-engineering-software,489
+493,رویت Revit,revit,489
+494,شهرسازی,urban,489
+495,مهندسی هوافضا,aerospace-engineering,426
+496,پیش‌رانش,propulsion,495
+497,نرم‌افزارهای مهندسی هوافضا,aerospace-engineering-software,495
+498,دینامیک پرواز و کنترل,flight-dynamics-control,495
+499,آیرودینامیک,aerodynamics,495
+500,مهندسی فضایی,space-engineering,495
+501,سازه‌های فضایی,space-structures,495
+502,مهندسی شیمی,chemical-engineering,426
+503,دروس عمومی مهندسی شیمی,general-chemical-engineering-courses,502
+504,نرم‌افزارهای مهندسی شیمی,chemical-engineering-software,502
+505,طراحی فرایند,process-design,502
+506,جداسازی,to-split,502
+507,ترموسینتیک,thermokinetic,502
+508,کاتالیست,catalyst,502
+509,پلیمر,polymer-engineering,502
+510,صنایع گاز,gas-industry,502
+511,مهندسی رباتیک,robotics-engineering,426
+512,برنامه‌نویسی ربات,robot-programming,511
+513,دروس عمومی مهندسی رباتیک,general-robotics-engineering-courses,511
+514,سنسورها,sensors,511
+515,کنترل رباتیک,robotic-control,511
+516,طراحی مکانیزم,mechanism-design,511
+517,مهندسی مواد,materials-engineering,426
+518,دروس عمومی مهندسی مواد,general-materials-engineering-courses,517
+519,نرم افزارهای مهندسی مواد,materials-engineering-software,517
+520,پلیمر,materials-polymer,517
+521,سرامیک,ceramic,517
+522,متالورژی,metallurgy,517
+523,نانوفناوری,nano-technology,517
+524,علم مواد,materials-science,517
+525,مهندسی پزشکی,biomedical-engineering,426
+526,بیومکانیک,biomechanic,525
+527,بیوالکتریک,bioelectric,525
+528,بیومتریال,biomaterial,525
+529,نرم‌افزارهای مهندسی پزشکی,medical-engineering-software,525
+530,مهندسی نفت,oil-mining-engineering,426
+531,نرم‌افزارها,oil-mining-engineering-software,530
+532,مباحث دانشگاهی مهندسی نفت,oil-academic-topics,530
+533,دروس عمومی مهندسی نفت,general-oil-mining-engineering-courses,530
+534,مهندسی کشاورزی,agricultural-engineering,426
+535,علوم و مهندسی خاک,soil-science-engineering,534
+536,مکانیزاسیون کشاورزی,agricultural-mechanization,534
+537,علوم و مهندسی باغبانی,horticultural-science-engineering,534
+538,دروس عمومی مهندسی کشاورزی,general-agricultural-engineering-courses,534
+539,مهارت‌های دانشگاهی,academic-skills,426
+540,LaTeX,latex,539
+541,مقاله‌نویسی,essay-writing,539
+542,رفرنس‌نویسی,reference-writing,539
+543,مهارت‌های ارائه,presentation-skill,539
+544,فهرست‌نویسی,listing,539
+545,پروپوزال‌نویسی,proposal-writing,539
+546,پایان‌نامه‌نویسی,dissertation-writing,539
+547,مهندسی راه‌آهن,railway-engineering,426
+548,مهندسی خط و سازه‌های ریلی,engineering-railway-lines-structures,547
+549,مهندسی حمل و نقل ریلی,rail-transport-engineering,547
+550,دروس مشترک مهندسی,common-engineering-course,426
+551,مشتق,derivative,550
+552,اتوکد,autocad,550
+553,ریاضی 2,math2,550
+554,ریاضی مهندسی,engineering-mathematics,550
+555,ریاضی عمومی,general-mathematics,550
+556,محاسبات عددی,numerical-calculations,550
+557,فیزیک عمومی,general-physics,550
+558,فیزیک هالیدی,halliday-physics,550
+559,اقتصاد مهندسی,engineering-economics,550
+560,فیزیک 1,physics1,550
+561,ریاضی 1,math1,550
+562,فیزیک پایه,basic-physics,550
+563,معادلات دیفرانسیل,differential-equations,550
+564,شیمی عمومی,general-chemistry,550
+565,فیزیک 2,physics2,550
+566,استاتیک,statics,550
+567,دانشگاهی: علوم‌پایه، انسانی، پزشکی,academic-sciences-humanities-medicine,
+568,رشته ریاضی,mathematics,567
+569,محض-کاربردی,purely-practical-math,568
+570,آمار,statistics,568
+571,جبر خطی,linear-algebra,568
+572,رگرسیون خطی,linear-regression,568
+573,انتگرال,integral,568
+574,رشته فیزیک,physics-science,567
+575,کیهان‌شناسی,cosmology,574
+576,نجوم,astronomy,574
+577,فیزیک پلاسما,plasma-physics,574
+578,فیزیک هسته‌ای,nuclear-physics,574
+579,فیزیک حالت جامد و ماده چگال,solid-state-physics-condensed-matter,574
+580,مهندسی اپتیک و لیزر,optics-laser-engineering,574
+581,بیوفیزیک,biophysics,574
+582,فیزیک کاربردی,applied-physics,574
+583,فیزیک کوانتوم,quantum-physics,574
+584,رشته شیمی,chemistry,567
+585,شیمی فیزیک,physical-chemistry,584
+586,محض-کاربردی,purely-practical-chemistry,584
+587,پلیمر,polymer,584
+588,شیمی آلی,organic-chemistry,584
+589,بیوشیمی,biochemistry,584
+590,رشته زیست شناسی,biology,567
+591,زیست عمومی,public-life,590
+592,زیست گیاهی,plant-life,590
+593,زیست جانوری,animal-life,590
+594,زیست سلولی و مولکولی,cellular-molecular-biology,590
+595,ژنتیک,genetics,590
+596,ویروس‌شناسی,virology,590
+597,بیوتکنولوژی,biotechnology,590
+598,علوم کامپیوتر,computer-science,567
+599,نظریه الگوریتم‌ها,theory-algorithm,598
+600,سیستم‌های اطلاعاتی,information-systems,598
+601,بیوانفورماتیک,bio-informatics,598
+602,ریاضیات گسسته,discrete-mathematics,598
+603,الگوریتم‌نویسی,algorithm-writing,598
+604,پزشکی و داروسازی,medicine-pharmaceuticals,567
+605,داروسازی,pharmacology,604
+606,درمان,treatment,604
+607,علوم اعصاب,neuroscience,604
+608,فیزیولوژی,physiology,604
+609,آناتومی,anatomy,604
+610,رشته دندانپزشکی,dentistry,604
+611,رادیولوژی,radiology,604
+612,رشته اقتصاد,economics-major,567
+613,علوم اقتصادی,economical-science,612
+614,اقتصاد خرد,microeconomics,612
+615,اقتصاد کلان,macroeconomics,612
+616,رشته روانشناسی,psychology,567
+617,روانشناسی اجتماعی,social-psychology,616
+618,علوم شناختی,cognitive-sciences,616
+619,روانشناسی بالینی,clinical-psychology,616
+620,روانشناسی عمومی,general-psychology,616
+621,علوم اجتماعی,social-sciences,567
+622,علوم سیاسی,political-science,621
+623,حقوق,law,621
+624,جامعه شناسی,sociology,621
+625,علوم انسانی,humanities-science,567
+626,ادبیات,literature,625
+627,فلسفه,philosophy,625
+628,رشته حسابداری,accounting-course,625
+629,ارتباطات و رسانه,communications-media,625
+630,رشته مدیریت,management-mba,567
+631,مدیریت بازرگانی,business-management,630
+632,مدیریت صنعتی,industrial-management,630
+633,کودک و نوجوان,kids-teens,
+634,پایه دوازدهم,12th-grade,633
+635,ریاضی پایه دوازدهم,12th-grade-mathematical,634
+636,حسابان دوازدهم,12th-grade-calculus,634
+637,زبان انگلیسی پایه دوازدهم,12th-grade-english,634
+638,فارسی پایه دوازدهم,12th-grade-persian,634
+639,پایه یازدهم,11th-grade,633
+640,ریاضی پایه یازدهم,11th-grade-mathematics,639
+641,حسابان یازدهم,11th-grade-calculus,639
+642,پایه دهم,10th-grade,633
+643,ریاضی پایه دهم,10th-grade-mathematics,642
+644,فیزیک پایه دهم,10th-grade-physics,642
+645,پایه نهم,ninth-grade,633
+646,ریاضی پایه نهم,9th-grade-mathematics,645
+647,علوم,science,645
+648,زبان انگلیسی پایه نهم,9th-grade-english,645
+649,فارسی پایه نهم,9th-grade-farsi,645
+650,عربی پایه نهم,9th-grade-arabic,645
+651,پایه ششم,6th-grade,633
+652,ریاضی ششم دبستان,6th-grade-math,651
+653,آمادگی آزمون تیزهوشان,gifted-exam-prep,651
+654,کنکور کارشناسی,bachelor-konkur,633
+655,مشاوره کنکور,konkur-counseling,654
+656,ریاضی کنکور تجربی,tajrobi-konkur-math,654
+657,معرفی رشته‌ها,major-introduction,654
+658,دروس عمومی کنکور کارشناسی,general-konkur-bachelor,654
+659,دروس تخصصی کنکور ریاضی فیزیک,math-physics-konkur,654
+660,دروس تخصصی کنکور تجربی,tajrobi-konkur,654
+661,دروس تخصصی کنکور انسانی,humanities-konkur,654
+662,المپیاد,scientific-olympiads,633
+663,المپیاد ریاضی,math-olympiad,662
+664,المپیاد کامپیوتر,cs-olympiad,662
+665,المپیاد فیزیک,physics-olympiad,662
+666,مهارت‌های کودک و نوجوان,kids-teen-skills,633
+667,زبان‌های خارجی برای کودک و نوجوان,language-kids-teens,666
+668,هوش مصنوعی برای کودک و نوجوان,kids-teens-ai,666
+669,کار با کامپیوتر برای کودک و نوجوان,kids-teens-computer,666
+670,برنامه نویسی برای کودک و نوجوان,برنامه-نویسی-کودک-نوجوان,666
+671,نقاشی برای کودک و نوجوان,drawing-children-teenagers,666
+672,فن‌بیان برای کودک و نوجوان,kids-teens-public-speaking,666
+673,مهارت نرم برای کودک و نوجوان,soft-skills-kids-teens,666
+674,سواد مالی برای کودک و نوجوان,financial-literacy-kids-teens,666
+675,ورزش برای کودک و نوجوان,sports-kids-teens,666
+676,هنر,art,
+677,مبانی هنر,fondamental-art,676
+678,سبک سورئالیسم,surrealism-style,677
+679,روانشناسی رنگ,color-psychology,677
+680,سبک کوبیسم,cubism-style,677
+681,سبک اکسپرسیونیسم,expressionism-style,677
+682,سبک امپرسیونیسم,impressionism-style,677
+683,سبک رئالیسم,realism-style,677
+684,رنگ‌شناسی,colorology,677
+685,هنرهای تجسمی,visual-art,677
+686,عکاسی,photography,676
+687,عکاسی صنعتی,commercial-photography,686
+688,عکاسی دیجیتال,digital-photography,686
+689,وسایل عکاسی,photographic-equipment,686
+690,عکاسی با موبایل,mobile-photography,686
+691,عکاسی حرفه ای,professional-photography,686
+692,مبانی عکاسی,basics-photography,686
+693,ویرایش عکس,photo-editing,686
+694,نقاشی,painting,676
+695,نقاشی مداد,pencil-drawing,694
+696,نقاشی اندام,body-painting,694
+697,نقاشی ضربه,stroke-painting,694
+698,کاریکاتور,caricature,694
+699,رنگ‌آمیزی,coloring,694
+700,نقاشی مینیاتوری,miniature-painting,694
+701,آبرنگ,watercolor,694
+702,نقاشی سیاه قلم,chiaroscuro,694
+703,نقاشی روی پارچه,painting-cloth,694
+704,نقاشی بوم,canvas-painting,694
+705,مداد رنگی,colored-pencil,694
+706,نقاشی هنری,artistic-painting,694
+707,نقاشی مدرن,modern-painting,694
+708,نقاشی انسان,human-drawing,694
+709,نقاشی ماندالا,mandala-painting,694
+710,نقاشی عکس,photo-painting,694
+711,نقاشی چهره,face-painting,694
+712,نقاشی فانتزی,fantasy-painting,694
+713,رنگ اکریلیک,acrylic-paint,694
+714,نقاشی طبیعت,nature-painting,694
+715,رنگ روغن,oil-colored,694
+716,نقاشی دیجیتال,digital-painting,694
+717,گرافیک,graphics,676
+718,لایت روم,lightroom,717
+719,متحرک‌سازی,animating,717
+720,ساخت لوگو,making-logo,717
+721,کورل,corel,717
+722,انیمیشن,animation,717
+723,تایپوگرافی,typography,717
+724,افتر افکت,after-effect,717
+725,ساخت پوستر,making-poster,717
+726,روتوش,retouching,717
+727,فتوشاپ,photoshop,717
+728,تصویرسازی,illustration,717
+729,ادیت عکس,photo-edit,717
+730,Blender,blender,717
+731,موشن گرافیک,motion-graphic,717
+732,ایندیزاین,indesign,717
+733,ایلوستریتور,illustrator,717
+734,طراحی,desig,676
+735,طراحی چهره,figure-drawing,734
+736,طراحی ساده,simple-design,734
+737,طراحی با مداد,pencil-sketch,734
+738,طراحی آناتومی بدن,body-anatomy-design,734
+739,معماری,architecture,676
+740,معماری نظری,theoretical-architecture,739
+741,اسکیس و راندو,skis-rando,739
+742,طراحی داخلی,interior-design,739
+743,راینو,rhinoceros,739
+744,اسکچاپ,sketchup,739
+745,تری دی مکس,3d-max,739
+746,طراحی مد,fashion-design,676
+747,الگو و دوخت,pattern-sewing,746
+748,طراحی لباس,cloth-design,746
+749,گلدوزی,embroidery,746
+750,خیاطی,tailoring,746
+751,جواهرسازی و طراحی جواهر,jewelry-making-jewelry-design,746
+752,طلاسازی,goldsmithing,746
+753,صنایع دستی,handicrafts,676
+754,صنایع دستی چوبی,wooden-handicrafts,753
+755,بافت و نساجی,texture-textile,753
+756,صنایع دستی فلزی,metal-handicrafts,753
+757,پتینه,patina-work,753
+758,موسیقی,music,676
+759,تئوری (علم) موسیقی,theory-music,758
+760,آواز و پرورش صدا,singing-training-voice-training,758
+761,سازهای جهانی,universal-instruments,758
+762,گیتار,guitar,758
+763,آهنگسازی,music-composition,758
+764,سینما و تئاتر,cinema-theater,676
+765,بازیگری,acting,764
+766,ساخت کلیپ,making-clip,764
+767,ویرایش فیلم,video-editing,764
+768,کپ کات,capcut,764
+769,ادوبی پریمیر,adobe-premiere,764
+770,کارگردانی,director,764
+771,تدوین فیلم,video-editor,764
+772,نویسندگی,writing,764
+773,خوشنویسی,calligraphy,676
+774,خط تحریری,persian-handwriting,773
+775,نستعلیق,nastaliq,773
+776,ثلث,thuluth,773
+777,خوشنویسی و دست‌خط انگلیسی,english-calligraphy,773
+778,دوره‌های سطح‌بندی شده,leveled-english-language-course,
+779,انگلیسی کاربردی,practical-english,
+780,زبان آلمانی کاربردی,practical-german-language,
+781,سایر,other-technical-job-skills,
+782,ایجنت هوش مصنوعی,ai-agents,
+783,Google Gemini,google-gemini,
+784,اکسل پیشرفته,advanced-excel,
+785,دوره‌های سطح‌بندی شده,leveled-japanese-courses,
+786,سایر,programming-languages-other,
+787,سایر,other-network-courses,
+788,Uncategorized,uncategorized,
