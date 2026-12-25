@@ -9,10 +9,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "crawler"))
 
 from fetch import sanitize_reviews
 from public_sample import select_course, main
-from transform import FIELDS, category_edges, flatten_categories, duration_minutes, lesson_type, pick, to_ts
+from transform import FIELDS, category_edges, course_prices, flatten_categories, duration_minutes, lesson_type, pick, to_ts
 
 
 class PublicSampleTest(unittest.TestCase):
+    def test_course_price_package_selection(self):
+        cases = [
+            ({"price": {"FULL": 0, "CONTENT": 999}, "discounted_price": {"FULL": 0, "CONTENT": 500}}, (999, 500)),
+            ({"price": {"FULL": 1000, "CONTENT": 800}, "discounted_price": {"FULL": 900, "CONTENT": 400}}, (1000, 900)),
+            ({"price": {"FULL": 0, "CONTENT": 0, "UPGRADE": 500}}, (0, None)),
+            ({"price": {"FULL": None, "CONTENT": None, "UPGRADE": 500}}, (None, None)),
+            ({"price": {"FULL": 0, "CONTENT": 999}, "discounted_price": {"FULL": 100}}, (999, None)),
+        ]
+        for source, expected in cases:
+            with self.subTest(source=source):
+                self.assertEqual(course_prices(source), expected)
+
     def test_review_identity_is_not_saved(self):
         response = {"count": 1, "results": [{"id": 1, "user": {"full_name": "private"},
                     "review_description": "useful", "reply": {"text": "thanks", "user": "private"}}]}

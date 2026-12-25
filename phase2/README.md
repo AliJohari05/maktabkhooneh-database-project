@@ -12,6 +12,7 @@ This project collects public course information, transforms it into relational d
 - `generator/generate.py` and `load_synthetic.sql`: configurable synthetic-data generation and import.
 - `queries.sql`: analytical and representative service queries.
 - `docs/`: the phase 2 report and editable ER diagram.
+- `docs/COMMANDS_FA.md`: step-by-step Windows commands and explanations in Persian.
 - `tests/`: offline tests and a mock-server smoke test.
 
 Raw collection files, generated synthetic data, Python environments, caches, and local archives are excluded from Git. The real CSV files required to rebuild the database are included. The report is written in Persian.
@@ -68,6 +69,8 @@ The included snapshot contains 150 courses, 1,397 chapters, 11,003 lessons, and 
 Review-author identifiers are excluded. To satisfy the schema's enrollment constraint, the import creates anonymous synthetic users and enrollments for real reviews, plus synthetic orders and payments where required. These rows do not represent actual purchases. The `record_counts` view distinguishes real and synthetic rows.
 
 Twenty categories in the source have multiple parents. `category_parent` retains the observed relationships; the legacy `category.parent_id` stores only the first parent. Ten categories were observed in course details without a known parent in the collected category tree. Unknown time zones are currently assumed to be UTC; the source responses did not establish that this assumption is correct.
+
+The stored price is the positive FULL package price if available, otherwise the positive CONTENT price; UPGRADE is excluded. Discounts are derived from the corresponding package; a missing package discount is stored as zero. The schema stores a missing price as zero and the transform report counts such cases; this snapshot has none. A positive package price does not establish whether all course content is paid. The sample uses the first two catalog pages in the site's default order and may be biased.
 
 ## Collect a new sample
 

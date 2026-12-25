@@ -4,6 +4,7 @@
 # load_synthetic.sql -> queries.sql). It never touches data/real or data/synthetic.
 # Needs: python3 + requests + psycopg2-binary, a running PostgreSQL, a user allowed to create databases.
 #   bash tests/smoke_test.sh            (uses PG* environment variables for the connection)
+# The legacy fetch.py all endpoints are exercised against the mock only; they are not verified for live use.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TMP="$(mktemp -d)"

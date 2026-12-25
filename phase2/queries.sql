@@ -76,7 +76,7 @@ SELECT COUNT(*) AS courses, ROUND(AVG(lessons), 1) AS avg_lessons, MIN(lessons) 
        COUNT(*) FILTER (WHERE lessons = 0) AS courses_without_lessons
 FROM (SELECT co.course_id, COUNT(l.lesson_no) AS lessons FROM course co LEFT JOIN lesson l USING (course_id) GROUP BY co.course_id) t;
 
--- A6. (extra) Completeness of the collected reviews: the site's public counter vs rows we hold
+-- A6. (extra) Ratings and collected text reviews are different populations; this ratio is not completeness.
 SELECT COUNT(*) AS courses_with_counter, SUM(source_rating_cnt) AS site_counter_total,
        SUM(r.n) AS collected_reviews, ROUND(100.0 * SUM(r.n) / NULLIF(SUM(source_rating_cnt), 0), 1) AS collected_pct
 FROM course co LEFT JOIN (SELECT course_id, COUNT(*) AS n FROM review WHERE data_origin = 'real' GROUP BY course_id) r USING (course_id)

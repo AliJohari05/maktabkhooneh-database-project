@@ -106,6 +106,19 @@ def to_int(v):
         return None
 
 
+def course_prices(course):
+    prices = course.get("price")
+    discounted = course.get("discounted_price")
+    if isinstance(prices, dict) and ("FULL" in prices or "CONTENT" in prices):
+        full = to_int(prices.get("FULL"))
+        content = to_int(prices.get("CONTENT"))
+        kind = "FULL" if full is not None and full > 0 else "CONTENT" if content is not None and content > 0 else "FULL" if full is not None else "CONTENT"
+        price = to_int(prices.get(kind))
+        final = to_int(discounted.get(kind)) if isinstance(discounted, dict) else None
+        return price, final
+    return to_int(pick(course, FIELDS["course"]["price"])), to_int(pick(course, FIELDS["course"]["final_price"]))
+
+
 def to_float(v):
     try:
         return float(v)
@@ -364,13 +377,15 @@ def main():
             stats["unknown_level"] += 1
             level = "all_levels"
         # prices (Toman)
-        price, final = to_int(pick(c, C["price"])), to_int(pick(c, C["final_price"]))
+        price, final = course_prices(c)
         if price is None and final is not None:
             price = final
         if price is None:
             stats["null_price"] += 1
             price = 0
         disc = to_float(pick(c, C["discount"]))
+        if isinstance(c.get("price"), dict) and final is None:
+            disc = None
         if final is not None and price and final <= price:
             disc = round(100 * (price - final) / price)
         elif disc is not None and 0 < disc <= 1:

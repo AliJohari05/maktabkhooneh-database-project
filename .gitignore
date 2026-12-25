@@ -31,11 +31,11 @@ Thumbs.db
 /phase2/data/check_real/
 /phase2/data/pilot*/
 /phase2/data/sample*/
+/phase2/data/validation_run/
 /phase2/data/synthetic/*
 !/phase2/data/synthetic/.gitkeep
 
 /phase2/docs/make_report.py
 /phase2/docs/update_erd.py
-/phase2/make_submission.py
 /*.pdf
 /*.zip

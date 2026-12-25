@@ -39,7 +39,7 @@ import requests
 # Configuration (edit here)
 # ----------------------------------------------------------------------------
 BASE_URL = "https://maktabkhooneh.org"
-USER_AGENT = "AUT-DB-course-project/1.0 (student crawler; contact: alitehranijohari1384@gmail.com)"
+USER_AGENT = os.environ.get("CRAWLER_USER_AGENT", "AUT-DB-course-project/1.0 (student crawler)")
 DELAY = 1.0            # seconds between two requests (be gentle with the server)
 JITTER = 0.4           # random extra delay in [0, JITTER]
 TIMEOUT = 30           # seconds
