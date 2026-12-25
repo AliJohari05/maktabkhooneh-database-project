@@ -22,6 +22,11 @@ pgpass.conf
 
 .vscode/
 .idea/
+.agents/
+.gapcode/
+.claude/
+.codex/
+.cursor/
 .DS_Store
 Thumbs.db
 
